@@ -19,6 +19,7 @@ Now that you've gotten the files, and gotten Git set up, we can now start workin
 
 ## Updating the GBM Info
 Open up `index.html`. You should see a section that looks like this:
+
     <div class="container">
       <div class="row featurette">
         <div class="col-md-7" id="showing">
