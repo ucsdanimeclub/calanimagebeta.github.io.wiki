@@ -20,8 +20,6 @@ Now, I'll explain how to create that local version that you will edit and then m
 2. From the "Your Repositories" menu on the right side, click on the "calanimagebeta.github.io" repo. This is the repo holding the code for the club website!
 
 3. Click on the green "clone or download" button, and then click on "download zip". This is the easiest way (imo) to get the files and be done with it. You can also use git clone, but downloading is quick and sufficient for our purposes.
-![feawf](http://imgur.com/6aRinXj)
-![feawf](http://imgur.com/R4u6BXk)
 
 4. Extract the files in the zip into whatever folder you want to work in.
 
