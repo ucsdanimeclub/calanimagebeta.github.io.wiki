@@ -3,17 +3,36 @@ Now that you've gotten the files, and gotten Git set up, we can now start workin
 
 ## The Files and Folders
 
-**Folders:**
+### Folders:
 - `assets` folder: ignore, this contains Bootstrap code that we do not want to modify
 - `dist` folder: ignore, this also contains Bootstrap code that we do not want to modify
 - `fonts` folder: a folder containing all the font files that may be used in the website. This folder was created to keep everything organized, so if you want to use any other fonts, add them in here.
 - `images` folder: a folder containing all the image files used in the website. Add any images you use in here.
 
-**Files:**
+### Files:
 - `carousel.css`: The CSS file for the website. This file contains all the style information about the website (aka anything that makes the website look "pretty").
 - `CNAME`: has to do with the website's URL. Ignore.
 - `favicon.ico`: The little image next to the website's title on the browser tab when you open the website. Ignore.
 - `history.html`: The history page on the website.
 - `officers.html`: The officers page on the club website.
 - `index.html`: **The main page of the website!** This is what you will be modifying when you need to edit GBM info or event info.
+
+## Updating the GBM Info
+Open up `index.html`. You should see a section that looks like this:
+    <div class="container">
+      <div class="row featurette">
+        <div class="col-md-7" id="showing">
+          <h2 class="featurette-heading"><id="showing">Upcoming Showing</h2>
+          <hr id="showinghr">
+          <p class="lead"><a href="https://www.facebook.com/events/201717816922491/">Fall Quarter GBM 6: Happy Halloween!</a></p>
+          <p class="desc">Happy halloween! As per tradition, we will be having our annual Halloween cosplay contest at GBM! We will also be having a spooky surprise showing (ft. Miku??????)! Since we'll be having a special event, we will not be showing the mainstay this week, but we'll continue it during GBM 7! We will also be voting on the GBM 7 showing this week.</p>
+          <p class="lead" id="loc1"> Location: Meet up around Tapioca Express</p>          
+          <p class="lead"> Date: October 31st &lt;Monday of Week 6&gt; </p>
+          <p class="lead"> Time: 8PM </p>
+        </div>
+        <div class="col-md-5">
+          <img class="featurette-image img-responsive img-circle center-block" src="./images/upcoming_showing.jpg" alt="Showing" id="upcomingshowingimg">
+        </div>
+      </div>
+    </div>
 
