@@ -37,6 +37,12 @@ Open up `index.html`. You should see a section that looks like this:
       </div>
     </div>
 
+### Short Version
+- Update the link in the `<a href>` tag with the link for the Facebook event page of the GBM.
+- Update the text containing the GBM name
+- Update the GBM description
+- Update the location, date, and time as shown above (note: the font used does not have parentheses, so I've been using \< and \> as substitutes. HTML will not accept simply \< or \>, however, you have to use &lt; for less than and &gt; for greater than.
+
 Let's break down this code:
 - `<h2 class="featurette-heading"><id="showing">Upcoming Showing</h2>`: '
  
