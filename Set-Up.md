@@ -25,10 +25,12 @@ Now, I'll explain how to create that local version that you will edit and then m
 
 5. **On Windows**: Right click inside the folder with the files that you extracted. If you downloaded Git correctly, you should see an option for "Git Bash Here". Click this. This opens up a command line prompt for Git commands.
 
-    **On Mac**: Open up your terminal. Navigate to the folder containing your files using the `cd <pathname here>` command.
+    **On Mac**: Open up your terminal. Navigate to the folder containing your files using the        
+`cd <pathname here>` command.
 
 6. Using the command line, type `git init`. This initializes a new local git repository inside the folder.
 
-7. Using the command line, type `git remote add origin https://github.com/calanimagebeta/calanimagebeta.github.io.git`. This sets up Github as our remote repository, meaning that we can now send your changes into the Github repo so everyone else can see your changes as well, as well as getting other people's changes too.
+7. Using the command line, type      
+ `git remote add origin https://github.com/calanimagebeta/calanimagebeta.github.io.git`. This sets up Github as our remote repository, meaning that we can now send your changes into the Github repo so everyone else can see your changes as well, as well as getting other people's changes too.
 
 8. Congrats! You should now be all set up with Github!
