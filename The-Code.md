@@ -26,18 +26,24 @@ Open up `index.html`. You should see a section that looks like this:
           <h2 class="featurette-heading"><id="showing">Upcoming Showing</h2>
           <hr id="showinghr">
           <p class="lead"><a href="https://www.facebook.com/events/201717816922491/">Fall Quarter GBM 6: Happy Halloween!</a></p>
-          <p class="desc">Happy halloween! As per tradition, we will be having our annual Halloween cosplay   
-contest at GBM! We will also be having a spooky surprise showing (ft. Miku??????)! Since we'll be having a   
-special event, we will not be showing the mainstay this week, but we'll continue it during GBM 7! We will also   
-be voting on the GBM 7 showing this week.</p>
+          <p class="desc">Happy Halloween! As per tradition, we will be having our annual Halloween cosplay contest at GBM!.</p>
           <p class="lead" id="loc1"> Location: Meet up around Tapioca Express</p>          
           <p class="lead"> Date: October 31st &lt;Monday of Week 6&gt; </p>
           <p class="lead"> Time: 8PM </p>
         </div>
         <div class="col-md-5">
-          <img class="featurette-image img-responsive img-circle center-block"   
-src="./images/upcoming_showing.jpg" alt="Showing" id="upcomingshowingimg">
+          <img class="featurette-image img-responsive img-circle center-block" src="./images/upcoming_showing.jpg" alt="Showing" id="upcomingshowingimg">
         </div>
       </div>
     </div>
 
+Let's break down this code:
+- `<h2 class="featurette-heading"><id="showing">Upcoming Showing</h2>`: '
+ 
+    `<h2>` is a header tag. In html, there are headers from `<h1>` to `<h6>`, each of which are a different size. `<id>` is a way to separate/differentiate and organize different sections of your html code. Overall, you don't need to change this part.
+
+- `<p class="lead"><a href="https://www.facebook.com/events/201717816922491/">Fall Quarter GBM 6: Happy Halloween!</a></p>`
+
+    `<a href>` is the way to link a URL in HTML. Make sure to put the URL within quotes! You can see here that we are linking to the Facebook event page for the GBM. Make sure you also change the base text (in this case, "Fall Quarter GBM 6: Happy Halloween!") to the info/name of the GBM that we are on.
+
+- 
