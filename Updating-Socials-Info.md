@@ -1,7 +1,7 @@
 # Updating Upcoming Socials Info
 Open up `index.html`. You should see a section that looks like this:
 
-<div class="row featurette">
+    <div class="row featurette">
         <div class="col-md-7 col-md-push-5" id="social">
           <h2 class="featurette-heading"><id="social">Upcoming Social</h2>
           <hr id="socialhr">
