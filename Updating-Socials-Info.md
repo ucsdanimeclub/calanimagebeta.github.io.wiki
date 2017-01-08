@@ -1,5 +1,5 @@
 # Updating Upcoming Socials Info
-Open up `index.html`. You should see a section that looks like this:
+Open up `index.html`. You should see a section that looks similar to this (note the id = "social"):
 
     <div class="row featurette">
         <div class="col-md-7 col-md-push-5" id="social">
