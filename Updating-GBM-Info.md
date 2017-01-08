@@ -25,6 +25,7 @@ Open up `index.html`. You should see a section that looks like this:
 - Update the GBM description
 - Update the location, date, and time as shown above   
 (note: the font used does not have parentheses, so I've been using \< and \> as substitutes. HTML will not accept simply \< or \>, however, you have to use `&lt;` for less than and `&gt;` for greater than.)
+- Update the GBM picture and save as in the `images` folder as `upcoming_showing.jpg`. Picture should ideally be a square image (any size is fine).
 
 ## Long Version (completed version coming soon!)
 Let's break down this code:
