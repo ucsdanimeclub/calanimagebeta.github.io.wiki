@@ -1,6 +1,6 @@
 
 # Updating the GBM Info
-Open up `index.html`. You should see a section that looks like this:
+Open up `index.html`. You should see a section that looks like this (note the id = "showing"):
 
     <div class="container">
       <div class="row featurette">
