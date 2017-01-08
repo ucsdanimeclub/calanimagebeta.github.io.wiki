@@ -15,6 +15,7 @@ Open up `index.html`. You should see a section that looks like this:
         <div class="col-md-5 col-md-pull-7">
           <img class="featurette-image img-responsive img-circle center-block" src="./images/social.gif" alt="Social" id="socialimg">
         </div>
+    </div>
 
 ## Short Version
 - Update the link in the `<a href>` tag with the link for the Facebook event page of the social.
